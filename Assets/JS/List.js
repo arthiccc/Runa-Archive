@@ -1,7 +1,7 @@
 const listFolder = "https://raw.githubusercontent.com/kekuwi/RA-Edit/main/";
 const lists = {
     "2D": listFolder + "2D.json",
-    "3D": "./preview-data/3D.json",
+    "3D": listFolder + "3D.json",
     "Assets": listFolder + "Assets.json",
     "Background": listFolder + "Background.json",
 };
